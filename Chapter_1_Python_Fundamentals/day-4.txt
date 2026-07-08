@@ -1,0 +1,31 @@
+operator
+
+a + b #a,b-operand and operator
+
+
+f - formatted string
+name = "Utsav"
+age = 21
+
+print(f"My name is {name} and I am {age} years old.")
+
+
+
+#assignment operators
+#comparision operators
+#logical operators
+
+5.identity opoerator
+
+#membership operaorts(In Collection Check)
+
+
+XOR - same value xa vanney true ani diff xa vanney false
+
+start ma binary xa 0 xa vanney positive ani negative xa vanney 1 hunxa
+negative / -ve xa vanney 2's complement ma lagerw calculation garney 
+1's complemnt vanya 0 xa vaney 1 garney 
+2's complement vanya 1's complement + 1
+
+left shift -x2 multiply by 2 (<<)
+right shift -x2 divide by 2 (>>)
