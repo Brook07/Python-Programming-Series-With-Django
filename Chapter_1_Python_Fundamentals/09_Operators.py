@@ -2,7 +2,8 @@
 print("Arithmetic Operators in Python") 
 a = 10
 b = 7
-print(f"10 + 7 : {a + b}") #addition   f-fermented string
+
+print(f"10 + 7 : {a + b}") #addition   f-formatted string
 print(f"10 - 7 : {a - b}")  #subtraction
 print(f"10 * 7 : {a * b}")  #multiplication
 print(f"10 / 7 : {a / b}")  #division
@@ -39,8 +40,8 @@ print(f"marks <= 40: {marks <= 40}")  # Less or equal
 print("4. LOGICAL OPERATORS")
 has_ticket = True
 has_wallet = False
-print(f"AND (both true): {has_ticket and has_wallet}")
-print(f"OR (at least one true): {has_ticket or has_wallet}")
+print(f"AND (both true): {has_ticket and has_wallet}") #Flse
+print(f"OR (at least one true): {has_ticket or has_wallet}") #True
 print(f"NOT (reverse): {not has_ticket}")
 
 #eg of logical operators
