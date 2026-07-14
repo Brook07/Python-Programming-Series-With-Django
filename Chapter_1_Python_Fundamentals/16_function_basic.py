@@ -21,4 +21,4 @@ def is_even_or_odd(num):
 for i in range(1, 11):
     print(f"{i} is {is_even_or_odd(i)}")
 
-#f
+#fday 7
