@@ -14,7 +14,6 @@ def check_even_odd(num):
     
 result = check_even_odd(input_num)
 print(f"The number {input_num} is {result}.")   
-"""
 
 #parameters and arguments in funciton
 #default argument
@@ -29,3 +28,6 @@ power(2,3) #2 is base and 3 is exponent
 
 #power(b=2, e=3) #b is base and e is exponent    
 
+"""
+           
+    
