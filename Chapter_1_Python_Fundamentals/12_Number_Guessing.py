@@ -12,4 +12,4 @@ while (number != jackpot):
     counter += 1
     number = int(input("Guess again: "))
 
-print(f"Congratulations! You've guessed the correct number {jackpot} in {counter} attempts.")
+print(f"Congratulations! You've guessed the correct number {jackpot} in {counter + 1} attempts.")
