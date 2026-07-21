@@ -177,8 +177,9 @@ def deposit_money(user):
             print(f"Successfully deposited Rs. {amount}.")
             print(f"Your new balance is: Rs. {balance_2}")
 
-
+#-------------------------------
 #logout function
+#-------------------------------
 def logout():
     print("Logging out...")
     return
