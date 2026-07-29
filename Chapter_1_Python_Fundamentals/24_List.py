@@ -34,3 +34,19 @@ print([1,2,3,4,5,"hello",True]) # Prints a heterogeneous list containing integer
 print(list("hello")) # Converts the string "hello" into a list of its characters and prints it
 
 '''
+
+
+#zip 
+
+L1 = [1, 2, 3, 4]
+L2 = [-1, -2, -3, -4]
+
+result = zip(L1, L2)
+print(result)
+
+list(zip(L1, L2))  # Converts the zip object into a list of tuples and prints it
+
+for L1, L2 in zip(L1, L2):  # This line is incomplete and will raise a syntax error if executed
+    print(L1 + L2)  # This line will print the sum of each pair of elements
+
+L = [print,1, 1.4, "hello", True]  # Creates a heterogeneous list containing a function, an integer, a float, a string, and a boole
