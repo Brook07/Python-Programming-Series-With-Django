@@ -14,7 +14,7 @@ else:
     print(f"Result: {result}")
 finally:
     # Always execute
-    print("Execution completed.")"""
+    print("Execution completed.")
 
 #else
 try:
@@ -26,3 +26,20 @@ except Exception as e:
 else:
     print("File opened successfully.")
     f.read()
+
+"""
+
+#this is the example of exception handling in python. It is used to handle errors that may occur during the execution of a program. The try block contains the code that may raise an exception, and the except block contains the code that will be executed if an exception occurs.
+# The else block is executed if no exception occurs, and the finally block is always executed, regardless of whether an exception occurred or not. 
+
+try:
+    f = open ("sample1.txt","r")
+except FileNotFoundError: #exception handling for file not found error
+    print("Error: File not found.")
+except Exception as e: #general exception handling
+    print(f"An error occurred: {e}")
+else:  # Execute if no exception occurred
+    print("File opened successfully.") 
+    f.read()
+finally: # yo chai error aaye ni naaaye ni run huncha
+    print("Execution completed.")
