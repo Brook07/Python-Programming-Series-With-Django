@@ -40,7 +40,6 @@ f.close()  # close the file
 
 # how exactly open() works?
 # open() function takes two arguments, the first argument is the name of the file and the second argument is the mode in which the file is to be opened. The mode can be 'r' for read, 'w' for write, 'a' for append, 'x' for exclusive creation, 'b' for binary mode, 't' for text mode, '+' for updating (reading and writing).
-'''
 
 #write line by line to a file by passing items of a list to writelines() method
 L = ['hello\n', 'utsav\n', 'how is you life going on?\n']
@@ -59,3 +58,26 @@ f = open('./txt_file/1.1_sample.txt', 'r')  # open the file in read mode
 a = f.read(10)  # read the first 10 characters from the file
 print(a)
 f.close()  # close the file
+
+'''
+
+#readline by line from a file 
+f = open('./txt_file/1.1_sample.txt', 'r')  # open the file in read mode
+print(f.readline(),end='')        # read the first line from the file
+print(f.readline(),end='')        # read the second line from the file
+print(f.readline(),end='')        # read the third line from the file   
+
+
+# reading entire using readline
+f = open('./txt_file/1.1_sample.txt','r')
+
+while True:
+
+  data = f.readline()
+
+  if data == '':
+    break
+  else:
+    print(data,end='')
+
+f.close()
