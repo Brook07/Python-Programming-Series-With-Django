@@ -70,5 +70,3 @@ class Atm:
 obj1 = Atm() #creating another object of the class Atm
 obj1.menu() #calling the menu method of the class Atm   
 
-obj2 = Atm() #creating another object of the class Atm
-obj2.menu() #calling the menu method of the class Atm
