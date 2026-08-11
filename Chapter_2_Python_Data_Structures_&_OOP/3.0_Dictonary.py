@@ -49,7 +49,7 @@ s = {
          'english':34
      }
 }
-s
+
 # using sequence and dict function
 d4 = dict([('name','nitish'),('age',32),(3,3)])
 d4
@@ -59,3 +59,4 @@ d5
 # mutable items as keys
 d6 = {'name':'nitish',(1,2,3):2}
 print(d6)
+
