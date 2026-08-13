@@ -1,3 +1,4 @@
+#WSGI - Web Server Gateway Interface
 """
 WSGI config for first_project project.
 
