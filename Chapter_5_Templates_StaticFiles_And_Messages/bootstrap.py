@@ -1,0 +1,1 @@
+today i will look on into basic boot strap and implement some of them
