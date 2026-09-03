@@ -4,7 +4,7 @@ from register import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', views.add_show, name="addandshow"),
-    path('delete/<int:id>/', views.delete_data, name="deletedata"),
-    path('<int:id>/', views.update_data, name="udata"),
+    path('', views.AddShowView.as_view(), name="addandshow"),
+    path('delete/<int:id>/', views.DeleteDataView.as_view(), name="deletedata"),
+    path('<int:id>/', views.UpdateDataView.as_view(), name="udata"),
 ]

@@ -8,6 +8,6 @@ class StudentRegistration(forms.ModelForm):
         fields = ['name', 'email', 'password']
         widgets = {
             'name': forms.TextInput(attrs={'class':'form-control'}),
-            'email': forms.EmailInput(attrs={'class':'forms-control'}),
+            'email': forms.EmailInput(attrs={'class':'form-control'}),
             'password': forms.PasswordInput(attrs = {'class':'form-control'})
         }
