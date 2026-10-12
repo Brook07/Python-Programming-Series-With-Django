@@ -18,11 +18,13 @@ from django.contrib import admin
 from django.urls import include, path
 from rest_framework.routers import DefaultRouter
 
-from notes.views import NoteViewSet
+from notes.views import NoteModelViewSet, NoteViewSet
 
-# Router creates URL patterns for the registered ViewSet automatically.
+# A Router reads ViewSet action names and creates URL patterns and HTTP method
+# mappings automatically. Both implementations are registered for comparison.
 router = DefaultRouter()
-router.register('notes', NoteViewSet, basename='note')
+router.register('notes-viewset', NoteViewSet, basename='note-viewset')
+router.register('notes', NoteModelViewSet, basename='note')
 
 urlpatterns = [
     path('admin/', admin.site.urls),
