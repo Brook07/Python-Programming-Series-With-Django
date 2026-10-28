@@ -14,6 +14,20 @@ The API supports blog posts and reusable categories. A post author is always
 taken from the authenticated request, so a client cannot submit someone else's
 user ID as the author.
 
+## Locate the Project
+
+Project folder:
+
+```text
+Ch_11_DRF_Advanced_&_Real_World_APIs/mini_project_blog_api/
+```
+
+From the repository root, run:
+
+```bash
+cd 'Ch_11_DRF_Advanced_&_Real_World_APIs/mini_project_blog_api'
+```
+
 ## Request Flow
 
 ```text
@@ -228,9 +242,86 @@ python manage.py runserver
 
 The API is available at `http://127.0.0.1:8000/`.
 
+Open these URLs in a browser:
+
+- `http://127.0.0.1:8000/api/posts/` for the posts browsable API.
+- `http://127.0.0.1:8000/api/categories/` for the categories API.
+- `http://127.0.0.1:8000/api-auth/login/` for DRF session login.
+- `http://127.0.0.1:8000/admin/` for Django admin.
+
 The browsable API uses the standard DRF session login at
-`http://127.0.0.1:8000/api-auth/login/` only when that route is added to the
-project. Token clients should use `/api-token-auth/` as shown above.
+`http://127.0.0.1:8000/api-auth/login/`. Token clients should use
+`/api-token-auth/` as shown above.
+
+## Demo the API
+
+Use a second terminal while the server is running.
+
+### 1. Register a user
+
+```bash
+curl -X POST http://127.0.0.1:8000/api/register/ \
+    -H 'Content-Type: application/json' \
+    -d '{"username":"asha","email":"asha@example.com","password":"strong-pass-123"}'
+```
+
+### 2. Get an authentication token
+
+```bash
+curl -X POST http://127.0.0.1:8000/api-token-auth/ \
+    -H 'Content-Type: application/json' \
+    -d '{"username":"asha","password":"strong-pass-123"}'
+```
+
+Copy the returned token and set it in your terminal:
+
+```bash
+export TOKEN='paste-token-here'
+```
+
+### 3. Create a category and post
+
+Category changes require a staff user. Create one with
+`python manage.py createsuperuser`, then use its token for this request:
+
+```bash
+curl -X POST http://127.0.0.1:8000/api/categories/ \
+    -H "Authorization: Token $TOKEN" \
+    -H 'Content-Type: application/json' \
+    -d '{"name":"Django"}'
+```
+
+Copy the category `id` and use it to create a post:
+
+```bash
+curl -X POST http://127.0.0.1:8000/api/posts/ \
+    -H "Authorization: Token $TOKEN" \
+    -H 'Content-Type: application/json' \
+    -d '{"title":"My first API post","content":"Learning DRF advanced features.","category_id":1,"published":true}'
+```
+
+### 4. Demonstrate advanced features
+
+```bash
+curl 'http://127.0.0.1:8000/api/posts/?search=DRF&ordering=-created_at'
+curl 'http://127.0.0.1:8000/api/posts/?page=1&page_size=5'
+curl "http://127.0.0.1:8000/api/posts/1/" \
+    -H "Authorization: Token $TOKEN"
+```
+
+The post response demonstrates nested `author` and `category` data. Try editing
+the post with a different user's token to demonstrate the `403 Forbidden`
+permission response.
+
+## What to Show in a Demo
+
+1. Register a user and obtain a token.
+2. Create a category as a staff user.
+3. Create a post and show that the authenticated user becomes its author.
+4. Open the post list and point out the nested author and category objects.
+5. Demonstrate search, filtering, ordering, and pagination query parameters.
+6. Attempt to edit another user's post and show the permission failure.
+7. Explain token authentication, permissions, throttling, and serializers.
 
 ## 9. Run Tests
 

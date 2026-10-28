@@ -133,6 +133,8 @@ The goal is not to memorize every topic before moving forward. Each revision sta
 
 **Mini project:** Notes Management API.
 
+**Project:** `Ch_10_Django_REST_Framework_(DRF)/project_4_notes_api(ModelViewSet)/`
+
 ### Chapter 11: DRF Advanced and Real-World APIs
 
 **Current chapter:** This is the present focus.
@@ -150,6 +152,8 @@ The goal is not to memorize every topic before moving forward. Each revision sta
 7. Finish with nested serializers and a complete API workflow.
 
 **Mini project:** Blog API with users and categories.
+
+**Project:** `Ch_11_DRF_Advanced_&_Real_World_APIs/mini_project_blog_api/`
 
 **Repository area:** `Ch_11_DRF_Advanced_&_Real_World_APIs/`
 
@@ -204,8 +208,8 @@ For each topic, follow this cycle:
 - [ ] Chapter 7: CRUD project rebuilt
 - [ ] Chapter 8: authentication and permissions practiced
 - [ ] Chapter 9: advanced Django features revised
-- [ ] Chapter 10: basic Notes API rebuilt
-- [ ] Chapter 11: advanced Blog API completed
+- [x] Chapter 10: basic Notes API rebuilt
+- [x] Chapter 11: advanced Blog API completed
 - [ ] Chapter 12: Git and GitHub workflow practiced
 - [ ] Chapter 13: FastAPI and capstone project completed
 
